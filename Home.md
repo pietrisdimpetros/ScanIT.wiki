@@ -19,7 +19,7 @@ We Created This Project as a part of PeoplCert Education's Greece Coding BootCam
  b.Create a database named ScanIT
  c.Update Database through the NuGet Console Manager
 
-For this Project Scrum Master and was Vasilis Softsis
+For this Project Scrum Master was Vasilis Softsis
                  BackEnd Developers for Models,Controllers and Buisness Logic were Vasilis Softis and Timos Valais,
                  BackEnd Developers for Entity Models were Vasilis Softis,Timos Valais and Petros Pietris,
                  FrontEnd Developers, Concept Designers and SoftWare Designers where Petros Pietris.
